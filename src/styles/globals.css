@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 15 23 42;
+}
+
+html, body, #__next { height: 100%; }
+body { @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased; }
+.container-narrow { @apply max-w-6xl mx-auto px-4; }
+.kpi-card { @apply rounded-2xl shadow-sm p-5 border border-slate-200 bg-white dark:bg-slate-900/60 dark:border-slate-700; }

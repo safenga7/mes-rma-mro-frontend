@@ -1,0 +1,23 @@
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next
+/.next/
+/out/
+
+# storybook
+/storybook-static
+
+# testing
+/test-results/
+/playwright-report/
+/blob-report/
+
+# misc
+.DS_Store
+.env.local
+.env.*.local
+*.log
