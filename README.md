@@ -1,4 +1,5 @@
 # MES Frontend Platform
+![MES Dashboard](./screenshot.png)
 
 Production-style frontend built with Next.js and TypeScript.  
 Simulates manufacturing workflows, quality testing, and real-time KPI dashboards.
