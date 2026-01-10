@@ -1,38 +1,26 @@
+# MES Frontend Platform
 
-# Unified MES + RMA + MRO — Frontend (Next.js + TS)
+Production-style frontend built with Next.js and TypeScript.  
+Simulates manufacturing workflows, quality testing, and real-time KPI dashboards.
 
-This is a production-ready starter you can run immediately:
+## Key Features
+- KPI dashboards (FPY, OEE, WIP) with live refresh
+- MES station flow: serial input → loading → test stages → PASS/FAIL
+- Traceability view (latest status per unit)
+- CSV export for results
+- Local persistence (LocalStorage) to avoid losing data on refresh
+- Dark/Light mode with accessible contrast
+- Smooth micro-animations (Framer Motion)
+- End-to-end tests for critical flows (Playwright)
 
-## Quickstart
-```bash
-# 1) Install deps
-npm i
+## Tech Stack
+Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion, Playwright
 
-# 2) Dev server
-npm run dev
-
-# 3) Storybook
-npm run storybook
-
-# 4) E2E tests (needs dev server running on :3000)
-npm run test:e2e
-```
-
-## Stack
-- Next.js (App Router) + React + TypeScript
-- Tailwind CSS
-- Storybook 8
-- Playwright for E2E
-
-## Structure
-- `src/app` — routes (App Router)
-- `src/components` — reusable UI
-- `src/lib` — api helpers
-- `src/styles` — global styles
-- `.storybook` — storybook config
-- `tests/e2e` — playwright tests
+## Getting Started
+1. Install dependencies:
+   npm install
+2. Run the app:
+   npm run dev
 
 ## Notes
-- Screens implemented: Dashboard, MES Terminal, RMA/MRO, Traceability.
-- Accessibility: keyboard focus, ARIA roles on modal, large controls for shopfloor.
-- Replace placeholders with real API calls in `src/lib` and pages.
+This project is built to demonstrate production UI patterns: modular architecture, reliable UI states, and tested flows.
